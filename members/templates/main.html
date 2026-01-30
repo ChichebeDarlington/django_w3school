@@ -1,0 +1,18 @@
+{% extends "master.html" %}
+<!--  -->
+{% block title %} My Tennis Club {% endblock %}
+<!--  -->
+{% block content %} {% comment %}
+<h1>Hello</h1>
+{% endcomment %}
+<!--  -->
+{% include "myMenu.html" with me="Mazi" sponsor="chichebe" %}
+<h1>My Tennis Club</h1>
+
+<h3>Members</h3>
+
+<p>Check out all our <a href="members/">members</a></p>
+
+{% include "footer.html" %}
+<!--  -->
+{% endblock %}

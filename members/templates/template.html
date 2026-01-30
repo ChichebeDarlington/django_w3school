@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <body>
+    <p>The queryset object:</p>
+    {{ mymembers }}
+
+    <p>Loop through the items:</p>
+    <table border="1">
+      <tr>
+        <th>ID</th>
+        <th>Firstname</th>
+        <th>lastname</th>
+      </tr>
+      {% for mymember in mymembers %}
+      <tr>
+        <td>{{mymember.id}}</td>
+        <td>{{mymember.first_name}}</td>
+        <td>{{mymember.last_name}}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </body>
+</html>
